@@ -1,28 +1,22 @@
-# Hi, I'm Prithviraj Billa 👋
+# Hi, I'm Billa 👋
 
-I'm a **Member of Technical Staff at [OpenAI](https://openai.com/)**, where I'm building new enterprise products. I enjoy taking ambitious ideas from a blank page to dependable systems that work at real-world scale.
+I'm a **Member of Technical Staff at [OpenAI](https://openai.com/)**, where I'm building new enterprise products, specifically context layer.
 
 My work sits at the intersection of **AI infrastructure, large-scale product engineering, distributed systems, and technical leadership**. Over the past 10+ years, I've built products and platforms across OpenAI, Meta, and Bridgewater Associates.
 
-[LinkedIn](https://www.linkedin.com/in/prithviraj-billa/) · [Website](https://prithvirajbilla.github.io/) · [Email](mailto:prithviraj.m.billa@gmail.com) · [X](https://x.com/billaprithviraj)
+[LinkedIn](https://www.linkedin.com/in/prithviraj-billa/) · [Email](mailto:prithviraj.m.billa@gmail.com) · [X](https://x.com/prithvirajbilla)
 
 ## What I'm doing now
 
-At OpenAI, I'm focused on building enterprise products and exploring how AI changes the way people build, operate, and interact with software.
+At OpenAI, I'm focused on building new enterprise products and exploring how to improve depth of adoption for AI.  
 
-I care especially about:
-
-- AI systems that are useful, reliable, and safe in production
-- Infrastructure that helps small teams move quickly without giving up quality
-- Zero-to-one products that can grow to serve millions of people
-- Engineering cultures built around ownership, learning, and high standards
+Personally, I am doing a lot of reading about LLMs, GPUs and Inference. 
 
 ## Selected past work
 
 ### Meta — Staff Software Engineer & Tech Lead
 
 - Led infrastructure for AI Solutions and Automation in Integrity, using generative AI to automate human-review workflows and help reduce severe harm across Facebook and Instagram.
-- Built foundations for data preparation, fine-tuning, deployment, evaluation, experimentation, and monitoring of LLM-powered systems.
 - Previously helped lead Community Messaging in Messenger, building experiences including Community Chats, Broadcast Channels, private channels, events, and side chats.
 - Worked on messaging systems serving **80M+ daily active users** and processing **1.5B messages per month**.
 
@@ -41,7 +35,7 @@ I care especially about:
 | [AlgorithmCoding](https://github.com/Prithvirajbilla/AlgorithmCoding) | A collection of algorithm and coding problems. |
 | [AxisHack](https://github.com/Prithvirajbilla/AxisHack) | A deployable translation server designed to help applications cross language barriers with minimal integration work. |
 
-I've also contributed to the [Scala programming language](https://github.com/scala/scala) and [Akka HTTP](https://github.com/akka/akka-http).
+I've also contributed to the [Scala Compiler](https://github.com/scala/scala) and [Akka HTTP](https://github.com/akka/akka-http).
 
 ## A little more about me
 
